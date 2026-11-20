@@ -32,3 +32,8 @@ hw6/.venv/
 hw6/CS528-HW_6.md
 hw6/report/*
 !hw6/report/run-output.txt
+
+# hw8: assignment text, report and runbook kept local; raw failover runs local
+hw8/CS528-HW_8.md
+hw8/report/*
+hw8/results/
