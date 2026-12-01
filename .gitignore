@@ -37,3 +37,9 @@ hw6/report/*
 hw8/CS528-HW_8.md
 hw8/report/*
 hw8/results/
+
+# hw9: assignment text, plan, report and runbook kept local; client run output local
+hw9/CS528-HW_9.md
+hw9/HW9_PLAN.md
+hw9/report/*
+hw9/results/
